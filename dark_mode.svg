@@ -21,11 +21,11 @@ text, tspan {white-space: pre;}
 <tspan x="20" y="30">deivid@micael</tspan> —————————————————————————————————————————————————
 <tspan x="20" y="50" class="cc">. </tspan><tspan class="key">OS</tspan>:<tspan class="cc"> ....................... </tspan><tspan class="value">Fedora Linux, Windows, Android</tspan>
 <tspan x="20" y="70" class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc" id="age_data_dots"> ..................... </tspan><tspan class="value" id="age_data">21 years, 11 months, 19 days</tspan>
-<tspan x="20" y="90" class="cc">. </tspan><tspan class="key">Host</tspan>:<tspan class="cc"> ...................................... </tspan><tspan class="value">CodeFlow Labs</tspan>
+<tspan x="20" y="90" class="cc">. </tspan><tspan class="key">Host</tspan>:<tspan class="cc"> ...................................... </tspan><tspan class="value">hub xp (Afya)</tspan>
 <tspan x="20" y="110" class="cc">. </tspan><tspan class="key">Kernel</tspan>:<tspan class="cc"> ................... </tspan><tspan class="value">Software Engineer (Full Stack)</tspan>
 <tspan x="20" y="130" class="cc">. </tspan><tspan class="key">IDE</tspan>:<tspan class="cc"> ..................................... </tspan><tspan class="value">Cursor, VS Code</tspan>
 <tspan x="20" y="150" class="cc">. </tspan>
-<tspan x="20" y="170" class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Programming</tspan>:<tspan class="cc"> .... </tspan><tspan class="value">TypeScript, JavaScript, Python</tspan>
+<tspan x="20" y="170" class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Programming</tspan>:<tspan class="cc"> ....... </tspan><tspan class="value">TypeScript, JavaScript, SQL</tspan>
 <tspan x="20" y="190" class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Framework</tspan>:<tspan class="cc"> ..... </tspan><tspan class="value">React, Next.js, Node.js, NestJS</tspan>
 <tspan x="20" y="210" class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Real</tspan>:<tspan class="cc"> ...................... </tspan><tspan class="value">Portuguese, English</tspan>
 <tspan x="20" y="230" class="cc">. </tspan>
